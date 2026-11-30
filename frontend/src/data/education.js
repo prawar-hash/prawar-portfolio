@@ -6,7 +6,7 @@ const education = [
     degree: 'Master of Computer Applications (MCA)',
     institution: 'Acropolis Institute of Technology & Research, Indore',
     period: '2025 – Present',
-    score: 'CGPA: 7.80 (1st Semester)',
+    score: 'CGPA: 7.47',
   },
   {
     id: 'graduation',
